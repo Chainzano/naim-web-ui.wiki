@@ -1,3 +1,12 @@
-NAIM Web UI lets operators inspect compute nodes, manage models and configure workloads in a browser.
+![NAIM Web UI](https://raw.githubusercontent.com/Chainzano/naim-web-ui/main/docs/brand/cover.png)
 
-[View the source and build instructions](https://github.com/Chainzano/naim-web-ui) · [Chainzano](https://chainzano.com)
+NAIM Web UI lets operators manage planes, models, nodes, and access in a browser. Caddy serves the interface and sends API and MCP requests to the controller.
+
+Start the controller with [NAIM CLI](https://github.com/Chainzano/naim-cli). The controller contract comes from [NAIM Core](https://github.com/Chainzano/naim-node).
+
+## Guides
+
+- [Build and test](https://github.com/Chainzano/naim-web-ui/wiki/Build-and-test)
+- [Run with a controller](https://github.com/Chainzano/naim-web-ui/wiki/Run-with-a-controller)
+
+[Repository](https://github.com/Chainzano/naim-web-ui) · [Controller contract](https://github.com/Chainzano/naim-web-ui/blob/main/contracts/naim-contracts.json) · [Container settings](https://github.com/Chainzano/naim-web-ui/blob/main/docker-compose.yml)
